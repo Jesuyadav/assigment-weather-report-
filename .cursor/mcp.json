@@ -1,0 +1,42 @@
+{
+  "mcpServers": {
+    "Docker": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-v",
+        "/var/run/docker.sock:/var/run/docker.sock",
+        "mcp-server-docker:latest"
+      ],
+      "betterAICodeMCPId": "5"
+    },
+    "MongoDB": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-mongo-server",
+        "mongodb://username:pass@mongodb.localhost/sample_namespace"
+      ],
+      "betterAICodeMCPId": "24"
+    },
+    "MySQL": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "path/to/mysql_mcp_server",
+        "run",
+        "mysql_mcp_server"
+      ],
+      "env": {
+        "MYSQL_HOST": "localhost",
+        "MYSQL_PORT": "3306",
+        "MYSQL_USER": "your_username",
+        "MYSQL_PASSWORD": "your_password",
+        "MYSQL_DATABASE": "your_database"
+      },
+      "betterAICodeMCPId": "22"
+    }
+  }
+}

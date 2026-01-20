@@ -1,0 +1,48 @@
+INFO:     Started server process [21996]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:55485 - "GET /weather-report?lat=46.95&lon=7.45 HTTP/1.1" 200 OK
+Excel file created: weather_data.xlsx
+INFO:     127.0.0.1:55675 - "GET /export/excel HTTP/1.1" 200 OK
+PDF file created: weather_report.pdf
+INFO:     127.0.0.1:55806 - "GET /export/pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56017 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56318 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56606 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56606 - "GET /openapi.json HTTP/1.1" 200 OK
+Excel file created: weather_data.xlsx
+INFO:     127.0.0.1:56773 - "GET /export/excel HTTP/1.1" 200 OK
+Excel file created: weather_data.xlsx
+INFO:     127.0.0.1:56800 - "GET /export/excel HTTP/1.1" 200 OK
+PDF file created: weather_report.pdf
+INFO:     127.0.0.1:57730 - "GET /export/pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59459 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60000 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60000 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60375 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60375 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60863 - "GET /weather-report?lat=78&lon=65 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60863 - "GET /weather-report?lat=78&lon=65 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61324 - "GET /all-data HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61324 - "GET /all-data HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61828 - "GET /last-48h HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61828 - "GET /last-48h HTTP/1.1" 200 OK
+Excel file created: weather_data.xlsx
+INFO:     127.0.0.1:62214 - "GET /export/excel HTTP/1.1" 200 OK
+Excel file created: weather_data.xlsx
+INFO:     127.0.0.1:62214 - "GET /export/excel HTTP/1.1" 200 OK
+Excel file created: weather_data.xlsx
+INFO:     127.0.0.1:62214 - "GET /export/excel HTTP/1.1" 200 OK
+PDF file created: weather_report.pdf
+INFO:     127.0.0.1:63697 - "GET /export/pdf HTTP/1.1" 200 OK
+PDF file created: weather_report.pdf
+INFO:     127.0.0.1:63697 - "GET /export/pdf HTTP/1.1" 200 OK
+PDF file created: weather_report.pdf
+INFO:     127.0.0.1:63697 - "GET /export/pdf HTTP/1.1" 200 OK
+Excel file created: weather_data.xlsx
+INFO:     127.0.0.1:51302 - "GET /export/excel HTTP/1.1" 200 OK
+PDF file created: weather_report.pdf
+INFO:     127.0.0.1:51443 - "GET /export/pdf HTTP/1.1" 200 OK
+PDF file created: weather_report.pdf
+INFO:     127.0.0.1:51443 - "GET /export/pdf HTTP/1.1" 200 OK
